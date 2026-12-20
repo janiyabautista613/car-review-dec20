@@ -1,5 +1,9 @@
 # Car Review — One Line
 
+[![make.fun · u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae](https://make.fun/badge/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae.svg)](https://make.fun/bounty/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae)
+[![rank](https://make.fun/badge/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae/janiyabautista613/car-review-dec20/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae)
+[![reward](https://make.fun/badge/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae/janiyabautista613/car-review-dec20/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae)
+
 [![test](https://github.com/janiyabautista613/car-review-dec20/actions/workflows/test.yml/badge.svg)](https://github.com/janiyabautista613/car-review-dec20/actions/workflows/test.yml)
 
 Entry for the make.fun bounty
